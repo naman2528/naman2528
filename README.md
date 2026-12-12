@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Naman Jain 👋
 
-<!--
-**naman2528/naman2528** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **Data Analyst / Data Scientist** | MCA (Data Science), CGC University Mohali
 
-Here are some ideas to get you started:
+🔭 Portfolio: **[naman2528.github.io/portfolio](https://naman2528.github.io/portfolio/)**
+📫 Email: namangarg361@gmail.com
+💼 LinkedIn: [Naman Jain](https://www.linkedin.com/in/naman-garg-1a537b35a)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+Python · Pandas · NumPy · Matplotlib · PostgreSQL · Power BI · MS Office · DSA · MERN stack · Microsoft Azure (learning)
+
+## Live projects
+- [Churn Prediction Lab](https://github.com/naman2528/churn-prediction-lab)
+- [Customer Segmentation Lab](https://github.com/naman2528/customer-segmentation-lab)
+- [Sales Forecasting Lab](https://github.com/naman2528/sales-forecasting-lab)
+- [A/B Test Analyzer](https://github.com/naman2528/ab-test-analyzer)
+
+## Certifications
+IBM Introduction to AI (Coursera) · NASSCOM FutureSkills Prime Data Processing and Visualisation · Deloitte Data Analytics job simulation (Forage) · AWS Solutions Architecture job simulation (Forage)
+
+Open to Data Analyst and Data Scientist internships and entry-level roles.
