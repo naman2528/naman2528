@@ -13,7 +13,7 @@ Python · Pandas · NumPy · Matplotlib · PostgreSQL · Power BI · MS Office �
 - [Churn Prediction Lab](https://naman2528.github.io/churn-prediction-lab/)
 - [Customer Segmentation Lab](https://naman2528.github.io/customer-segmentation-lab/)
 - [Sales Forecasting Lab](https://naman2528.github.io/sales-forecasting-lab/)
-- [A/B Test Analyzer](https://github.com/naman2528/ab-test-analyzer)
+- [A/B Test Analyzer](https://naman2528.github.io/ab-test-analyzer/)
 
 ## Certifications
 IBM Introduction to AI (Coursera) · NASSCOM FutureSkills Prime Data Processing and Visualisation · Deloitte Data Analytics job simulation (Forage) · AWS Solutions Architecture job simulation (Forage)
