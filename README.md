@@ -4,7 +4,7 @@ Aspiring **Data Analyst / Data Scientist** | MCA (Data Science), CGC University 
 
 🔭 Portfolio: **[naman2528.github.io/portfolio](https://naman2528.github.io/portfolio/)**
 📫 Email: namangarg361@gmail.com
-💼 LinkedIn: [Naman Jain](www.linkedin.com/in/namanjain2528)
+💼 LinkedIn: [Naman Jain](https://www.linkedin.com/in/namanjain2528)
 
 ## What I work with
 Python · Pandas · NumPy · Matplotlib · PostgreSQL · Power BI · MS Office · DSA · MERN stack · Microsoft Azure (learning)
