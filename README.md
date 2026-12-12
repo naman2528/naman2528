@@ -10,7 +10,7 @@ Aspiring **Data Analyst / Data Scientist** | MCA (Data Science), CGC University 
 Python · Pandas · NumPy · Matplotlib · PostgreSQL · Power BI · MS Office · DSA · MERN stack · Microsoft Azure (learning)
 
 ## Live projects
-- [Churn Prediction Lab](https://github.com/naman2528/churn-prediction-lab)
+- [Churn Prediction Lab](https://naman2528.github.io/churn-prediction-lab/)
 - [Customer Segmentation Lab](https://github.com/naman2528/customer-segmentation-lab)
 - [Sales Forecasting Lab](https://github.com/naman2528/sales-forecasting-lab)
 - [A/B Test Analyzer](https://github.com/naman2528/ab-test-analyzer)
